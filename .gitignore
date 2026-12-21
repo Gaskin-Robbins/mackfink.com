@@ -1,0 +1,9 @@
+# Private source capture and authoring files are not part of the public site.
+source-content/
+*.zip
+contact-sheet.jpg
+.wrangler/
+node_modules/
+.env*
+!.env.example
+.DS_Store
