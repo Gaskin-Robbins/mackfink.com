@@ -8,3 +8,4 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 @media(max-width:360px){.speaking-head h1{font-size:3.2rem}}
 @media(max-width:850px){.header-inner{position:relative;height:auto;min-height:88px;flex-wrap:wrap;gap:0}.header-inner>.brand{margin-block:25px}.mobile-menu{flex-basis:100%}.mobile-menu summary{position:absolute;right:0;top:0;height:88px}.mobile-menu nav{position:static;padding:12px 0 24px;border-bottom:0;box-shadow:none}}
+.mobile-menu summary:focus-visible{outline-offset:-3px}
