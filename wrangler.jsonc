@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mackfink-com",
+  "compatibility_date": "2026-12-21",
+  "account_id": "cdcb549fdd7df1b944df4a86e88c8918",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "mackfink.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./public",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": { "enabled": true }
+  }
+}
