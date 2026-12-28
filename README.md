@@ -1,6 +1,6 @@
 # mackfink.com
 
-Mackenzie Finklea’s communications, storytelling, speaking, and author website. Plain, editable HTML and CSS, served through Cloudflare Workers Static Assets. There is no application runtime, build step, database, or client-side JavaScript.
+Mackenzie Finklea Gaskins’s communications, storytelling, speaking, and author website. Plain, editable HTML and CSS, served through Cloudflare Workers Static Assets. There is no application runtime, build step, database, or client-side JavaScript.
 
 ## Local development
 
